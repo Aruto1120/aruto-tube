@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>あるとチューブ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>あるとチューブ</h1>
+  <input type="text" id="search" placeholder="動画を検索...">
+</header>
+
+<main>
+  <div id="videoList" class="grid"></div>
+</main>
+
+<!-- 再生エリア -->
+<div id="playerModal" class="modal">
+  <span id="closeBtn">×</span>
+  <video id="player" controls></video>
+  <h2 id="videoTitle"></h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
